@@ -415,16 +415,41 @@ button:active {
     transform: translateY(0);
   }
 }
+.btn-presente {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 10px;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+.slot-destino {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.destino-btn-svg {
+  display: block;
+  border-radius: 999px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
+  transition: transform 0.2s ease;
+}
+
+.btn-presente:hover .destino-btn-svg {
+  transform: scale(1.05);
+}
 
 @media (max-width: 600px) {
-  .container {
-    margin: 20px 15px;
-    padding: 30px 20px;
+  .btn-presente {
+    flex-wrap: wrap;
+    font-size: 1rem;
+    gap: 8px;
   }
-  .titulo-convite {
-    font-size: 2.2rem;
-  }
-  .mapa-container iframe {
-    height: 200px;
+
+  .destino-btn-svg {
+    transform: scale(0.9);
   }
 }
